@@ -1,0 +1,13 @@
+- baseline
+    - reproduce gpt (karpathy)
+- improvements
+    - flash attention
+    - mamba2 ?
+    - sparse attention ?
+    - moe
+    - looped
+- families (open, papers):
+    - deepseek?
+    - qwen?
+    - mistral?
+    - llama?
