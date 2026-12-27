@@ -1,0 +1,9 @@
+/bpe
+/bpe-sanitize
+/artifacts/
+/libbpe.so
+__pycache__/
+/*.bpe
+/*.ids
+/*.dSYM/
+/.scale/

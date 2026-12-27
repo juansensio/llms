@@ -1,0 +1,453 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "python": "3.12.9",
+  "packages": {
+    "tiktoken": "0.14.0",
+    "sentencepiece": "0.2.3"
+  },
+  "compilers": [
+    "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "rustc 1.100.0 (0ef1bc386 2026-11-09)"
+  ],
+  "inputs": {
+    "train": {
+      "bytes": 200000351,
+      "sha256": "4549d213cd5d5ddb6eb72dc30936454add8929655d022a17b428002cb6c63443",
+      "url": null
+    },
+    "train-large": {
+      "bytes": 1006405992,
+      "sha256": "47c85ffd19a78d283177924ba552a7e6bd936a2e9425a97928457d3b3f4c9da8",
+      "url": null
+    },
+    "Spanish": {
+      "bytes": 18000024,
+      "sha256": "a1aa2b1972a848495dd4f35bf379840f07423d00acb6dd98918c13a696035fff",
+      "url": null
+    },
+    "English": {
+      "bytes": 26000066,
+      "sha256": "7f08648c4c62f1c3d512d61097ed2aac1eca2c24048837925edae44a9bb7aee3",
+      "url": null
+    },
+    "Multilingual": {
+      "bytes": 26228839,
+      "sha256": "6b53461563d748c292a4d8f0e49e3455bd34d210d1cde400dc2a8ad5f63cc1f2",
+      "url": null
+    },
+    "Source": {
+      "bytes": 26018728,
+      "sha256": "e418bb884e4f41c4a13981e7dafbbc2774672b6fa7f9f1c1500838cff9b70310",
+      "url": null
+    },
+    "JSON": {
+      "bytes": 17259123,
+      "sha256": "b5d7880bc94a02842a7a4a77707435e119c5eec2f8073892231093924afbdf7d",
+      "url": null
+    },
+    "es.large.gz": {
+      "bytes": 80000000,
+      "sha256": "a46b0c89c1e046293f7d7deeecdf18a2b0cb5c1fc56ade7093fdd0499d1b184a",
+      "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/mono/es.txt.gz"
+    },
+    "en.large.gz": {
+      "bytes": 80000000,
+      "sha256": "7af08bef4229b034731084cb6e57c64e8993527754f94f26dcec8359d58c6b94",
+      "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/mono/en.txt.gz"
+    },
+    "fr.large.gz": {
+      "bytes": 80000000,
+      "sha256": "f838c8cf63294e11ec0d4958a7a458c31e42733c2795d8011da0d0732e8f3092",
+      "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/mono/fr.txt.gz"
+    },
+    "de.large.gz": {
+      "bytes": 80000000,
+      "sha256": "25a116157ad49ff77b790dc94b461dc49133790dd67e765661b73ab85211367c",
+      "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/mono/de.txt.gz"
+    },
+    "pl.large.gz": {
+      "bytes": 33539436,
+      "sha256": "9a381c2b14713e45bff41f9484d1846cbe0fafa038d5cd2773afda82f8c001fc",
+      "url": "https://object.pouta.csc.fi/OPUS-Europarl/v8/mono/pl.txt.gz"
+    },
+    "spa.bz2": {
+      "bytes": 6403186,
+      "sha256": "ece2a7440a72143f0e123552fe7d6f7a75900ab7f282b9461b0fcec6a7a8b08b",
+      "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences.tsv.bz2"
+    },
+    "eng.bz2": {
+      "bytes": 24998191,
+      "sha256": "97eeb4cdb9ea60c4c90501fbf50b39896e2effa99bf44690da876e5b74f83ebf",
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2"
+    },
+    "fra.bz2": {
+      "bytes": 9864530,
+      "sha256": "a64892a64e4703da081418f143bd8a856c7870907c082e8977fe1255fa9e9d5c",
+      "url": "https://downloads.tatoeba.org/exports/per_language/fra/fra_sentences.tsv.bz2"
+    },
+    "deu.bz2": {
+      "bytes": 12200038,
+      "sha256": "dc56c411041fed2d56e3e98e203818da32906f76e1bb102c7236acc1bcd2c294",
+      "url": "https://downloads.tatoeba.org/exports/per_language/deu/deu_sentences.tsv.bz2"
+    },
+    "rus.bz2": {
+      "bytes": 15777650,
+      "sha256": "9cc6f191921d070eabb2b8d3f72d34bee9f20d7a63652c60d37597c83dad376b",
+      "url": "https://downloads.tatoeba.org/exports/per_language/rus/rus_sentences.tsv.bz2"
+    },
+    "jpn.bz2": {
+      "bytes": 3420010,
+      "sha256": "3c1648eb224f895aeba0b2028d37281c201ad7390f7ad5bf66abd89a51ed8e0f",
+      "url": "https://downloads.tatoeba.org/exports/per_language/jpn/jpn_sentences.tsv.bz2"
+    },
+    "ara.bz2": {
+      "bytes": 774322,
+      "sha256": "cf6c494f11ddac8fa6d2156cf5c8af8e6e211a1be445f55d66c5dff1b5660fb2",
+      "url": "https://downloads.tatoeba.org/exports/per_language/ara/ara_sentences.tsv.bz2"
+    },
+    "cmn.bz2": {
+      "bytes": 1263491,
+      "sha256": "dc296c9808dabaf2c5c6ed17d74a9fdf7331fb1a4b171fe555acbe720884a010",
+      "url": "https://downloads.tatoeba.org/exports/per_language/cmn/cmn_sentences.tsv.bz2"
+    },
+    "python.tar.gz": {
+      "bytes": 27554483,
+      "sha256": "b4387264881e09bbd3dbb703750adb472335c98c1ca1ffebfef34e3665b3df19",
+      "url": "https://codeload.github.com/python/cpython/tar.gz/refs/tags/v3.12.8"
+    },
+    "cities.json": {
+      "bytes": 17259123,
+      "sha256": "b5d7880bc94a02842a7a4a77707435e119c5eec2f8073892231093924afbdf7d",
+      "url": "https://raw.githubusercontent.com/lutangar/cities.json/master/cities.json"
+    },
+    "tiktoken.tar.gz": {
+      "bytes": 35532,
+      "sha256": "1aa4b5bfacafe8f18133a56770fef19690ebc255469e48296d8010d23fcf041d",
+      "url": "https://codeload.github.com/openai/tiktoken/tar.gz/refs/tags/0.14.0"
+    }
+  },
+  "training": [
+    {
+      "engine": "C",
+      "target": 32768,
+      "actual": 32768,
+      "bytes": 198712804,
+      "seconds": 3.634994584019296,
+      "pre_fit_peak_MiB": 352.171875,
+      "peak_MiB": 1187.25,
+      "model_bytes": 260133
+    },
+    {
+      "engine": "C",
+      "target": 65536,
+      "actual": 65536,
+      "bytes": 198712804,
+      "seconds": 3.9909025419619866,
+      "pre_fit_peak_MiB": 352.28125,
+      "peak_MiB": 1198.15625,
+      "model_bytes": 522277
+    },
+    {
+      "engine": "C",
+      "target": 131072,
+      "actual": 131072,
+      "bytes": 198712804,
+      "seconds": 3.799664042016957,
+      "pre_fit_peak_MiB": 352.1875,
+      "peak_MiB": 1203.96875,
+      "model_bytes": 1046565
+    },
+    {
+      "engine": "SentencePiece",
+      "target": 32768,
+      "actual": 32768,
+      "bytes": 198712804,
+      "seconds": 7.844548084016424,
+      "pre_fit_peak_MiB": 352.375,
+      "peak_MiB": 1522.984375,
+      "model_bytes": 572106
+    },
+    {
+      "engine": "SentencePiece",
+      "target": 65536,
+      "actual": 65536,
+      "bytes": 198712804,
+      "seconds": 8.061696084041614,
+      "pre_fit_peak_MiB": 351.890625,
+      "peak_MiB": 1551.59375,
+      "model_bytes": 1195037
+    },
+    {
+      "engine": "SentencePiece",
+      "target": 131072,
+      "actual": 131072,
+      "bytes": 198712804,
+      "seconds": 8.284429375024047,
+      "pre_fit_peak_MiB": 352.171875,
+      "peak_MiB": 1581.78125,
+      "model_bytes": 2471100
+    },
+    {
+      "engine": "C",
+      "target": 131072,
+      "actual": 131072,
+      "bytes": 1000000307,
+      "seconds": 16.84471316699637,
+      "pre_fit_peak_MiB": 1542.453125,
+      "peak_MiB": 4936.921875,
+      "model_bytes": 1046565
+    },
+    {
+      "engine": "SentencePiece",
+      "target": 131072,
+      "actual": 131072,
+      "bytes": 1000000307,
+      "seconds": 38.26988995797001,
+      "pre_fit_peak_MiB": 1542.109375,
+      "peak_MiB": 5372.203125,
+      "model_bytes": 2468914
+    }
+  ],
+  "scanner": [
+    {
+      "domain": "Spanish",
+      "engine": "C",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "0",
+      "seconds": "0.075401417"
+    },
+    {
+      "domain": "Spanish",
+      "engine": "tiktoken",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "0",
+      "seconds": "0.278876625"
+    },
+    {
+      "domain": "Spanish",
+      "engine": "tiktoken",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "1",
+      "seconds": "0.279849875"
+    },
+    {
+      "domain": "Spanish",
+      "engine": "C",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "1",
+      "seconds": "0.075217833"
+    },
+    {
+      "domain": "Spanish",
+      "engine": "C",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "2",
+      "seconds": "0.076926375"
+    },
+    {
+      "domain": "Spanish",
+      "engine": "tiktoken",
+      "bytes": "18000024",
+      "spans": "4113649",
+      "pass": "2",
+      "seconds": "0.285317083"
+    },
+    {
+      "domain": "English",
+      "engine": "C",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "0",
+      "seconds": "0.103885834"
+    },
+    {
+      "domain": "English",
+      "engine": "tiktoken",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "0",
+      "seconds": "0.459893166"
+    },
+    {
+      "domain": "English",
+      "engine": "tiktoken",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "1",
+      "seconds": "0.458649459"
+    },
+    {
+      "domain": "English",
+      "engine": "C",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "1",
+      "seconds": "0.108561125"
+    },
+    {
+      "domain": "English",
+      "engine": "C",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "2",
+      "seconds": "0.109506959"
+    },
+    {
+      "domain": "English",
+      "engine": "tiktoken",
+      "bytes": "26000066",
+      "spans": "6878325",
+      "pass": "2",
+      "seconds": "0.458487333"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "C",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "0",
+      "seconds": "0.13173975"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "tiktoken",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "0",
+      "seconds": "0.30997325"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "tiktoken",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "1",
+      "seconds": "0.309249125"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "C",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "1",
+      "seconds": "0.134065792"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "C",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "2",
+      "seconds": "0.132465292"
+    },
+    {
+      "domain": "Multilingual",
+      "engine": "tiktoken",
+      "bytes": "26228839",
+      "spans": "4019991",
+      "pass": "2",
+      "seconds": "0.303768875"
+    },
+    {
+      "domain": "Source",
+      "engine": "C",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "0",
+      "seconds": "0.097444709"
+    },
+    {
+      "domain": "Source",
+      "engine": "tiktoken",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "0",
+      "seconds": "0.673106792"
+    },
+    {
+      "domain": "Source",
+      "engine": "tiktoken",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "1",
+      "seconds": "0.661021584"
+    },
+    {
+      "domain": "Source",
+      "engine": "C",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "1",
+      "seconds": "0.095422625"
+    },
+    {
+      "domain": "Source",
+      "engine": "C",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "2",
+      "seconds": "0.097017333"
+    },
+    {
+      "domain": "Source",
+      "engine": "tiktoken",
+      "bytes": "26018728",
+      "spans": "6967617",
+      "pass": "2",
+      "seconds": "0.67169175"
+    },
+    {
+      "domain": "JSON",
+      "engine": "C",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "0",
+      "seconds": "0.042545667"
+    },
+    {
+      "domain": "JSON",
+      "engine": "tiktoken",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "0",
+      "seconds": "0.398835417"
+    },
+    {
+      "domain": "JSON",
+      "engine": "tiktoken",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "1",
+      "seconds": "0.395437959"
+    },
+    {
+      "domain": "JSON",
+      "engine": "C",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "1",
+      "seconds": "0.041752125"
+    },
+    {
+      "domain": "JSON",
+      "engine": "C",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "2",
+      "seconds": "0.041938208"
+    },
+    {
+      "domain": "JSON",
+      "engine": "tiktoken",
+      "bytes": "17259123",
+      "spans": "5632214",
+      "pass": "2",
+      "seconds": "0.40997175"
+    }
+  ]
+}

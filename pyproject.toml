@@ -9,3 +9,8 @@ dependencies = [
     "regex>=2026.12.28",
     "tiktoken>=0.14.0",
 ]
+
+[dependency-groups]
+dev = [
+    "sentencepiece>=0.2.3",
+]
